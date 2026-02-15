@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:paddingTop="24dp"
+    android:paddingBottom="24dp"
+    tools:context=".MainActivity">
+
+    <!-- 1. 中间部分：App Logo, 名称和监测状态卡片 -->
+    <LinearLayout
+        android:id="@+id/top_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_actions_container"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="spread_inside">
+
+        <ImageView
+            android:id="@+id/app_logo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_launcher_foreground"
+            app:tint="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/app_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="走路提醒"
+            android:textAppearance="@style/TextAppearance.PhoneWarn.HeadlineLarge"
+            android:textSize="24sp" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/status_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="@color/surface"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp"
+            app:cardUseCompatPadding="true">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/status_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="监测状态"
+                    android:textAppearance="@style/TextAppearance.PhoneWarn.HeadlineMedium"
+                    android:textSize="20sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/status_message"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="未启动监测"
+                    android:textAppearance="@style/TextAppearance.PhoneWarn.BodyLarge"
+                    android:textColor="@color/onSurfaceVariant"
+                    android:textSize="14sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/status_title" />
+
+                <TextView
+                    android:id="@+id/dismiss_count_message"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="今日剩余暂停次数：10"
+                    android:textAppearance="@style/TextAppearance.PhoneWarn.LabelLarge"
+                    android:textColor="?attr/colorPrimary"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/status_message" />
+
+                <View
+                    android:id="@+id/status_indicator"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:background="@drawable/status_indicator_off"
+                    app:layout_constraintBottom_toBottomOf="@+id/status_title"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/status_title" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- 2. 权限引导卡片 -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_permissions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="?attr/colorPrimaryContainer"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="为了后台稳定运行，请开启以下权限"
+                    android:textAppearance="@style/TextAppearance.PhoneWarn.TitleLarge"
+                    android:textColor="?attr/colorOnPrimaryContainer"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- Overlay -->
+                <LinearLayout
+                    android:id="@+id/guide_overlay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical">
+                    <ImageView android:id="@+id/icon_overlay" android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/status_indicator_off" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:text="悬浮窗权限" android:textAppearance="@style/TextAppearance.PhoneWarn.BodyLarge" android:textColor="?attr/colorOnPrimaryContainer" android:textSize="13sp" />
+                    <TextView android:id="@+id/btn_fix_overlay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去开启 >" android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Sensor -->
+                <LinearLayout
+                    android:id="@+id/guide_sensor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical">
+                    <ImageView android:id="@+id/icon_sensor" android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/status_indicator_off" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:text="身体传感器权限" android:textAppearance="@style/TextAppearance.PhoneWarn.BodyLarge" android:textColor="?attr/colorOnPrimaryContainer" android:textSize="13sp" />
+                    <TextView android:id="@+id/btn_fix_sensor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去授权 >" android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Battery -->
+                <LinearLayout
+                    android:id="@+id/guide_battery"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical">
+                    <ImageView android:id="@+id/icon_battery" android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/status_indicator_off" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:text="忽略电池优化 (防杀)" android:textAppearance="@style/TextAppearance.PhoneWarn.BodyLarge" android:textColor="?attr/colorOnPrimaryContainer" android:textSize="13sp" />
+                    <TextView android:id="@+id/btn_fix_battery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去设置 >" android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Autostart & Background Popup -->
+                <LinearLayout
+                    android:id="@+id/guide_background_popup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical">
+                    <ImageView android:id="@+id/icon_background_popup" android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/status_indicator_off" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:text="自启动/后台弹出界面" android:textAppearance="@style/TextAppearance.PhoneWarn.BodyLarge" android:textColor="?attr/colorOnPrimaryContainer" android:textSize="13sp" />
+                    <TextView android:id="@+id/btn_fix_background_popup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去确认 >" android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+    <!-- 3. 底部部分：控制按钮和设置按钮 -->
+    <LinearLayout
+        android:id="@+id/bottom_actions_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Control button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/control_button"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginHorizontal="24dp"
+            android:text="启动监测"
+            android:textSize="18sp"
+            app:shapeAppearance="@style/ShapeAppearance.PhoneWarn.Button" />
+
+        <!-- Settings entry button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_settings"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="4dp"
+            android:text="功能设置"
+            android:textSize="14sp"
+            android:textColor="@color/onSurfaceVariant"
+            app:icon="@drawable/ic_settings" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Art Theme Palette -->
+    <!-- 1. Monet Blue (莫奈蓝) -->
+    <color name="art_blue">#5D7A8C</color>
+    <color name="art_blue_container">#DDE3EA</color>
+    <!-- 2. Van Gogh Yellow (向日葵黄 - 已调暗) -->
+    <color name="art_yellow">#B8860B</color>
+    <color name="art_yellow_container">#F5F0E1</color>
+    <!-- 3. Morandi Pink (莫兰迪粉) -->
+    <color name="art_pink">#B5838D</color>
+    <color name="art_pink_container">#F8EDEB</color>
+    <!-- 4. Matisse Green (马蒂斯绿) -->
+    <color name="art_green">#2A9D8F</color>
+    <color name="art_green_container">#E9F5F3</color>
+    <!-- 5. Gauguin Orange (高更橘 - 已调暗) -->
+    <color name="art_orange">#A0522D</color>
+    <color name="art_orange_container">#F4E4D7</color>
+    <!-- 6. Gauguin Red (高更红 - 已调暗) -->
+    <color name="art_red">#8B0000</color>
+    <color name="art_red_container">#FADADD</color>
+    <!-- 7. Vermeer Pearl (戴珍珠耳环的少女-青) -->
+    <color name="art_teal">#264653</color>
+    <color name="art_teal_container">#D1DADE</color>
+    <!-- 8. Dali Purple (达利紫) -->
+    <color name="art_purple">#6D597A</color>
+    <color name="art_purple_container">#E9E3ED</color>
+    <!-- 9. Cezanne Ochre (塞尚赭石) -->
+    <color name="art_ochre">#A47148</color>
+    <color name="art_ochre_container">#F1E8E0</color>
+    <!-- 10. Klimt Gold (克林姆特金) -->
+    <color name="art_gold">#C09D3E</color>
+    <color name="art_gold_container">#F5F0E1</color>
+    <!-- 11. Picasso Gray (毕加索灰) -->
+    <color name="art_gray">#4A4E69</color>
+    <color name="art_gray_container">#E2E2E9</color>
+
+    <!-- Previous Additions -->
+    <!-- 12. Hokusai Indigo (北斋靛) -->
+    <color name="art_indigo">#1A237E</color>
+    <color name="art_indigo_container">#E8EAF6</color>
+    <!-- 13. Munch Crimson (蒙克深红) -->
+    <color name="art_crimson">#B71C1C</color>
+    <color name="art_crimson_container">#FFEBEE</color>
+    <!-- 14. Renoir Rose (雷诺阿瑰红) -->
+    <color name="art_rose">#AD1457</color>
+    <color name="art_rose_container">#FCE4EC</color>
+    <!-- 15. Degas Lavender (德加薰衣草) -->
+    <color name="art_lavender">#673AB7</color>
+    <color name="art_lavender_container">#EDE7F6</color>
+    <!-- 16. Miro Cyan (米罗青) -->
+    <color name="art_cyan">#0097A7</color>
+    <color name="art_cyan_container">#E0F7FA</color>
+    <!-- 17. Da Vinci Brown (达芬奇棕) -->
+    <color name="art_brown">#5D4037</color>
+    <color name="art_brown_container">#EFEBE9</color>
+
+    <!-- New Artistic Additions -->
+    <!-- 18. Botticelli Moss (波提切利苔藓绿) -->
+    <color name="art_moss">#606C38</color>
+    <color name="art_moss_container">#E9EDC9</color>
+    <!-- 19. Raphael Azure (拉斐尔蔚蓝) -->
+    <color name="art_azure">#005F73</color>
+    <color name="art_azure_container">#E0FBFC</color>
+    <!-- 20. Turner Mist (透纳迷雾灰) -->
+    <color name="art_mist">#708D81</color>
+    <color name="art_mist_container">#F1F3F2</color>
+    <!-- 21. Goya Ink (戈雅墨黑) -->
+    <color name="art_ink">#2B2D42</color>
+    <color name="art_ink_container">#EDF2F4</color>
+    <!-- 22. Caravaggio Umber (卡拉瓦乔暗褐) -->
+    <color name="art_umber">#332211</color>
+    <color name="art_umber_container">#EAE0D5</color>
+    <!-- 23. Rembrandt Night (伦勃朗之夜) -->
+    <color name="art_night">#001219</color>
+    <color name="art_night_container">#E2E2E2</color>
+
+    <!-- Material colors -->
+    <color name="purple_50">#F3E5F5</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+
+    <!-- Status colors -->
+    <color name="success">#4CAF50</color>
+    <color name="onWarning">#FFFFFF</color>
+
+    <!-- Error colors -->
+    <color name="error">#B00020</color>
+    <color name="errorContainer">#FFDAD6</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="onErrorContainer">#410002</color>
+
+    <!-- Background colors -->
+    <color name="background">#FBFAF5</color>
+    <color name="surface">#FBFAF5</color>
+    <color name="surfaceVariant">#F0EEE4</color>
+    <color name="onBackground">#1C1B1F</color>
+    <color name="onSurface">#1C1B1F</color>
+    <color name="onSurfaceVariant">#49454F</color>
+
+    <!-- Divider color -->
+    <color name="divider">#E0E0E0</color>
+</resources>

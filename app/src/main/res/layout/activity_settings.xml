@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:elevation="0dp"
+        android:background="@android:color/transparent">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="?attr/homeAsUpIndicator"
+            app:title="功能设置" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="12dp">
+
+            <!-- App Task Hide -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardBackgroundColor="@color/surface"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="1dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="?attr/colorOutlineVariant">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="20dp">
+
+                    <LinearLayout
+                        android:id="@+id/text_container"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="16dp"
+                        android:orientation="vertical"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/switch_hide_background"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="隐藏多任务界面"
+                            android:textAppearance="?attr/textAppearanceTitleMedium" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="在最近任务列表中隐藏此应用"
+                            android:textAppearance="?attr/textAppearanceBodySmall"
+                            android:textColor="?attr/colorOnSurfaceVariant" />
+                    </LinearLayout>
+
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/switch_hide_background"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Theme Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"
+                android:text="艺术色系 (23种可选)"
+                android:textAppearance="?attr/textAppearanceLabelLarge"
+                android:textColor="?attr/colorPrimary" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardBackgroundColor="@color/surface"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="1dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="?attr/colorOutlineVariant">
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="20dp">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_blue" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_blue" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_yellow" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_yellow" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_pink" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_pink" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_green" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_green" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_orange" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_orange" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_red" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_red" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_teal" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_teal" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_purple" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_purple" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_ochre" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_ochre" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_gold" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_gold" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_gray" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_gray" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_indigo" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_indigo" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_crimson" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_crimson" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_rose" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_rose" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_lavender" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_lavender" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_cyan" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_cyan" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_brown" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_brown" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+
+                        <!-- New Artistic Colors Icons -->
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_moss" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_moss" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_azure" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_azure" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_mist" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_mist" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_ink" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_ink" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_umber" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@color/art_umber" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/theme_night" android:layout_width="48dp" android:layout_height="48dp" android:background="@color/art_night" android:clickable="true" android:focusable="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.PhoneWarn.Circle" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Sensitivity -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"
+                android:text="监测参数"
+                android:textAppearance="?attr/textAppearanceLabelLarge"
+                android:textColor="?attr/colorPrimary" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="@color/surface"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="1dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="?attr/colorOutlineVariant">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="监测灵敏度"
+                        android:textAppearance="?attr/textAppearanceTitleMedium" />
+
+                    <com.google.android.material.slider.Slider
+                        android:id="@+id/slider_sensitivity"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:valueFrom="0.0"
+                        android:valueTo="100.0"
+                        android:stepSize="1.0" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="灵敏度越高，越细微的动作都会触发提醒"
+                        android:textAppearance="?attr/textAppearanceBodySmall"
+                        android:textColor="?attr/colorOnSurfaceVariant" />
+
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="16dp" android:background="?attr/colorOutlineVariant" />
+
+                    <TextView
+                        android:id="@+id/text_debounce_label"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="传感器消抖时间: 1.0秒"
+                        android:textAppearance="?attr/textAppearanceTitleMedium" />
+
+                    <com.google.android.material.slider.Slider
+                        android:id="@+id/slider_debounce"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:valueFrom="0.1"
+                        android:valueTo="3.0"
+                        android:stepSize="0.1" />
+
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="16dp" android:background="?attr/colorOutlineVariant" />
+
+                    <TextView
+                        android:id="@+id/text_duration_label"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="弹窗显示时间: 0.5秒"
+                        android:textAppearance="?attr/textAppearanceTitleMedium" />
+
+                    <com.google.android.material.slider.Slider
+                        android:id="@+id/slider_duration"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:valueFrom="0.1"
+                        android:valueTo="5.0"
+                        android:stepSize="0.1" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <!--
+        进一步缩小图标比例到 40% (0.4)
+        并确保其完全居中 (pivotX/Y = 512)
+    -->
+    <group
+        android:scaleX="0.4"
+        android:scaleY="0.4"
+        android:pivotX="512"
+        android:pivotY="512">
+        <!-- 禁令标志部分 -->
+        <path
+            android:fillColor="#2D1A16"
+            android:pathData="M400 768c0 140.8 115.2 256 256 256s256-115.2 256-256-115.2-256-256-256-256 115.2-256 256z m256 192c-105.6 0-192-86.4-192-192 0-41.6 12.8-80 35.2-112l268.8 268.8c-32 22.4-73.6 35.2-112 35.2z m192-192c0 38.4-12.8 80-35.2 112l-268.8-268.8c86.4-60.8 204.8-41.6 268.8 44.8 22.4 32 35.2 70.4 35.2 112z" />
+        <!-- 手机形状部分 -->
+        <path
+            android:fillColor="#2D1A16"
+            android:pathData="M396.8 1024v-64H188.8l-12.8-12.8V864h160v-64H176V192h448v256h64V51.2L636.8 0H163.2L112 51.2v921.6L163.2 1024h233.6zM176 76.8l12.8-12.8h422.4l12.8 12.8V128H176V76.8z" />
+    </group>
+</vector>

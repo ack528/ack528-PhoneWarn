@@ -1,0 +1,184 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.PhoneWarn" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Main theme colors (Default Art: Blue) -->
+        <item name="colorPrimary">@color/art_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/art_blue_container</item>
+        <item name="colorOnPrimaryContainer">@color/art_teal</item>
+
+        <item name="colorSecondary">@color/art_teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/art_teal_container</item>
+        <item name="colorOnSecondaryContainer">@color/art_teal</item>
+
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/onBackground</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorSurfaceVariant">@color/surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/onSurfaceVariant</item>
+
+        <item name="colorOutline">@color/divider</item>
+
+        <!-- Typography -->
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.PhoneWarn.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.PhoneWarn.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.PhoneWarn.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.PhoneWarn.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.PhoneWarn.TitleMedium</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.PhoneWarn.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.PhoneWarn.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.PhoneWarn.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.PhoneWarn.LabelLarge</item>
+    </style>
+
+    <!-- Art Theme Variants -->
+    <style name="Theme.PhoneWarn.Blue" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_blue</item>
+        <item name="colorPrimaryContainer">@color/art_blue_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Yellow" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_yellow</item>
+        <item name="colorPrimaryContainer">@color/art_yellow_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Pink" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_pink</item>
+        <item name="colorPrimaryContainer">@color/art_pink_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Green" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_green</item>
+        <item name="colorPrimaryContainer">@color/art_green_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Orange" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_orange</item>
+        <item name="colorPrimaryContainer">@color/art_orange_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Red" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_red</item>
+        <item name="colorPrimaryContainer">@color/art_red_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Teal" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_teal</item>
+        <item name="colorPrimaryContainer">@color/art_teal_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Purple" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_purple</item>
+        <item name="colorPrimaryContainer">@color/art_purple_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Ochre" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_ochre</item>
+        <item name="colorPrimaryContainer">@color/art_ochre_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Gold" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_gold</item>
+        <item name="colorPrimaryContainer">@color/art_gold_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Gray" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_gray</item>
+        <item name="colorPrimaryContainer">@color/art_gray_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Indigo" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_indigo</item>
+        <item name="colorPrimaryContainer">@color/art_indigo_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Crimson" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_crimson</item>
+        <item name="colorPrimaryContainer">@color/art_crimson_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Rose" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_rose</item>
+        <item name="colorPrimaryContainer">@color/art_rose_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Lavender" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_lavender</item>
+        <item name="colorPrimaryContainer">@color/art_lavender_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Cyan" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_cyan</item>
+        <item name="colorPrimaryContainer">@color/art_cyan_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Brown" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_brown</item>
+        <item name="colorPrimaryContainer">@color/art_brown_container</item>
+    </style>
+
+    <!-- New Theme Variants -->
+    <style name="Theme.PhoneWarn.Moss" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_moss</item>
+        <item name="colorPrimaryContainer">@color/art_moss_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Azure" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_azure</item>
+        <item name="colorPrimaryContainer">@color/art_azure_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Mist" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_mist</item>
+        <item name="colorPrimaryContainer">@color/art_mist_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Ink" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_ink</item>
+        <item name="colorPrimaryContainer">@color/art_ink_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Umber" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_umber</item>
+        <item name="colorPrimaryContainer">@color/art_umber_container</item>
+    </style>
+    <style name="Theme.PhoneWarn.Night" parent="Theme.PhoneWarn">
+        <item name="colorPrimary">@color/art_night</item>
+        <item name="colorPrimaryContainer">@color/art_night_container</item>
+    </style>
+
+    <!-- Custom Styles -->
+    <style name="PermissionItemStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingVertical">4dp</item>
+    </style>
+    <style name="PermissionIconStyle">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.PhoneWarn.Circle</item>
+        <item name="android:background">?attr/colorSurfaceVariant</item>
+    </style>
+    <style name="PermissionActionStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelLarge</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:paddingHorizontal">8dp</item>
+    </style>
+    <style name="ShapeAppearance.PhoneWarn.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="ShapeAppearance.PhoneWarn.Button" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Text appearances -->
+    <style name="TextAppearance.PhoneWarn.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.PhoneWarn.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.PhoneWarn.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.PhoneWarn.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.PhoneWarn.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.PhoneWarn.BodyLarge" parent="TextAppearance.Material3.BodyLarge"/>
+    <style name="TextAppearance.PhoneWarn.BodyMedium" parent="TextAppearance.Material3.BodyMedium"/>
+    <style name="TextAppearance.PhoneWarn.BodySmall" parent="TextAppearance.Material3.BodySmall"/>
+    <style name="TextAppearance.PhoneWarn.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+</resources>
